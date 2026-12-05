@@ -2,6 +2,8 @@
 
 # C3 Happy Endings Mod Menu
 
+[![Support me on Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20me-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/c3ondeck)
+
 An  in-game mod menu for **Happy Endings** https://store.steampowered.com/app/4689440/Happy_Endings/
 
 Press **F2** or **Insert**, or click the **C3** tab at the bottom-left, to open it.
@@ -38,3 +40,7 @@ Unofficial fan project, not affiliated with the game's developers. You need your
 
 ## License
 MIT (this repository's code only; the game itself belongs to its owners)
+
+## Support
+
+If you like this mod, you can buy me a coffee on Ko-fi: https://ko-fi.com/c3ondeck

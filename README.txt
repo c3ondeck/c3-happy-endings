@@ -13,3 +13,5 @@ NOTES
 - Steam updates or "Verify integrity" undo the mod. Run Install.bat again.
 - Back up your save first: %AppData%\Happy Endings
 - The panel never changes customer count / the online leaderboard.
+
+Support me on Ko-fi: https://ko-fi.com/c3ondeck
