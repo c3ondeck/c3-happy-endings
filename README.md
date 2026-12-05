@@ -1,8 +1,8 @@
-# c3-happy-endings
+
 
 # C3 Happy Endings Mod Menu
 
-A red, futuristic in-game mod panel for **Happy Endings** (Steam). Single-player use only.
+An  in-game mod panel for **Happy Endings** (Steam). Single-player use only.
 
 Press **F2** or **Insert**, or click the **C3** tab at the bottom-left, to open it.
 
