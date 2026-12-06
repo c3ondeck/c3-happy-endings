@@ -16,6 +16,7 @@ Press **F2** or **Insert**, or click the **C3** tab at the bottom-left, to open 
 - Perfect massage autoplay and auto-accept bookings
 - Toggles for the game's own automation settings
 - Easy to edit: every button is one line in the `MENU` list in `src/mod.js`
+- with this you can unlock all the scenes in about 5 minutes
 
 The panel never changes customer count or anything the online leaderboard uses.
 
